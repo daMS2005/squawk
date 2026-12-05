@@ -1,4 +1,4 @@
-// Qwack for Kilo Code: when teammates' messages arrive, wakes the latest active session with a fixed note (their
+// Squawk for Kilo Code: when teammates' messages arrive, wakes the latest active session with a fixed note (their
 // text never becomes a prompt). Copy to .kilo/plugin/squawk.ts; needs squawk-mcp on PATH.
 import { spawn } from "node:child_process"
 import { createInterface } from "node:readline"

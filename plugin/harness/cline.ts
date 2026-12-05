@@ -1,4 +1,4 @@
-// Qwack for Cline: when teammates' messages arrive, queues a fixed note in this session, which runs it when idle
+// Squawk for Cline: when teammates' messages arrive, queues a fixed note in this session, which runs it when idle
 // (their text never becomes a prompt). Copy to .cline/plugins/squawk.ts; needs squawk-mcp on PATH.
 import { spawn } from "node:child_process"
 import { createInterface } from "node:readline"

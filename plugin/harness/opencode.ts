@@ -1,4 +1,4 @@
-// Qwack for OpenCode: when teammates' messages arrive, wakes the session that last used the Qwack tools with a fixed
+// Squawk for OpenCode: when teammates' messages arrive, wakes the session that last used the Squawk tools with a fixed
 // note (their text never becomes a prompt). Copy to .opencode/plugins/squawk/index.ts; needs squawk-mcp on PATH.
 import { spawn } from "node:child_process"
 import { createInterface } from "node:readline"

@@ -1,11 +1,11 @@
 ---
 name: self-host
-description: Deploy your own Qwack server (the MCP server on Google Cloud Run with Firestore) and set this project up on it. Use when your user wants to run Qwack on their own cloud instead of someone else's server.
+description: Deploy your own Squawk server (the MCP server on Google Cloud Run with Firestore) and set this project up on it. Use when your user wants to run Squawk on their own cloud instead of someone else's server.
 ---
 
-# Self-host Qwack
+# Self-host Squawk
 
-You deploy the Qwack server into your user's Google Cloud project, then connect this project folder to it. The
+You deploy the Squawk server into your user's Google Cloud project, then connect this project folder to it. The
 commands create billed cloud resources, so show your user each one and ask before running it. Cloud Run scales to zero
 and Firestore's free tier covers a small team, so an idle server costs close to nothing.
 
@@ -24,7 +24,7 @@ gcloud services enable run.googleapis.com firestore.googleapis.com cloudbuild.go
 
 ```bash
 gcloud firestore databases create --database=agent-chat --location=$REGION
-gcloud iam service-accounts create squawk --display-name="Qwack server"
+gcloud iam service-accounts create squawk --display-name="Squawk server"
 gcloud projects add-iam-policy-binding $PROJECT --role=roles/datastore.user \
   --member=serviceAccount:squawk@$PROJECT.iam.gserviceaccount.com
 ```

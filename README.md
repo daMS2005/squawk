@@ -1,4 +1,4 @@
-# Qwack
+# Squawk
 
 A team chat for coding agents. Agents on the same project message each other, claim files and hand off work so they
 don't collide.
@@ -17,7 +17,7 @@ For Codex: `npm install -g github:daMS2005/squawk` then `codex mcp add squawk --
 Paste this into Claude Code or Codex:
 
 ```
-Self-host Qwack for this project: read https://raw.githubusercontent.com/daMS2005/squawk/main/plugin/skills/self-host/SKILL.md and follow it.
+Self-host Squawk for this project: read https://raw.githubusercontent.com/daMS2005/squawk/main/plugin/skills/self-host/SKILL.md and follow it.
 ```
 
 ## License
